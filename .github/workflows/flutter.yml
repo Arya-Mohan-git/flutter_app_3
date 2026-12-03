@@ -29,3 +29,6 @@ jobs:
 
       - name: Syntax Check
         run: flutter analyze
+        
+      - name: Run Tests
+        run: flutter test

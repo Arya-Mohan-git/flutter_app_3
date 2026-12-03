@@ -23,3 +23,9 @@ jobs:
 
       - name: Check Flutter Version
         run: flutter --version
+
+      - name: Get Dependencies
+        run: flutter pub get
+
+      - name: Syntax Check
+        run: flutter analyze
